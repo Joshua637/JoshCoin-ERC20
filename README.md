@@ -32,7 +32,7 @@ The frontend enables users to:
 ## 🧠 Tech Stack
 
 
-- Smart Contract** : Solidity (ERC-20 Standard) 
+- Smart Contract : Solidity (ERC-20 Standard) 
 - Blockchain Network : Sepolia Testnet (via Infura) 
 - Framework : Hardhat (Compilation, Testing & Deployment) 
 - Frontend: React + Ethers.js v6 

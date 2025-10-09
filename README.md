@@ -33,13 +33,13 @@ The frontend enables users to:
 
 
 - Smart Contract** : Solidity (ERC-20 Standard) 
-- Blockchain Network** : Sepolia Testnet (via Infura) 
-- Framework** : Hardhat (Compilation, Testing & Deployment) 
-- Frontend** : React + Ethers.js v6 
-- Language** : JavaScript / TypeScript 
-- Wallet Integration** ; MetaMask
-- IDE / Tools** : Visual Studio Code (VSCode), Node.js (npm), PowerShell / CMD 
-  - ersion Control** : Git & GitHub
+- Blockchain Network : Sepolia Testnet (via Infura) 
+- Framework : Hardhat (Compilation, Testing & Deployment) 
+- Frontend: React + Ethers.js v6 
+- Language: JavaScript / TypeScript 
+- Wallet Integration : MetaMask
+- IDE / Tools : Visual Studio Code (VSCode), Node.js (npm), PowerShell / CMD 
+- Version Control: Git & GitHub
 
 ---
 

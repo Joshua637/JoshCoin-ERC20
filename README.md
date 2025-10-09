@@ -31,16 +31,15 @@ The frontend enables users to:
 
 ## 🧠 Tech Stack
 
-|------------|----------------|
-| **Smart Contract** | Solidity (ERC-20 Standard) |
-| **Blockchain Network** | Sepolia Testnet (via Infura) |
-| **Framework** | Hardhat (Compilation, Testing & Deployment) |
-| **Frontend** | React + Ethers.js v6 |
-| **Language** | JavaScript / TypeScript |
-| **Wallet Integration** | MetaMask |
-| **Environment Management** | dotenv (.env) for secure variables |
-| **IDE / Tools** | Visual Studio Code (VSCode), Node.js (npm), PowerShell / CMD |
-| **Version Control** | Git & GitHub |
+
+- Smart Contract** : Solidity (ERC-20 Standard) 
+- Blockchain Network** : Sepolia Testnet (via Infura) 
+- Framework** : Hardhat (Compilation, Testing & Deployment) 
+- Frontend** : React + Ethers.js v6 
+- Language** : JavaScript / TypeScript 
+- Wallet Integration** ; MetaMask
+- IDE / Tools** : Visual Studio Code (VSCode), Node.js (npm), PowerShell / CMD 
+  - ersion Control** : Git & GitHub
 
 ---
 
